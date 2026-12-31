@@ -9,18 +9,10 @@ GreenEX provides a clean and intuitive interface designed to make currency conve
 ### Screenshots
 
 <p align="center">
-
 <img width="1254" height="1254" alt="Green Currency Exchange Globe Icon" src="https://github.com/user-attachments/assets/1646b116-0100-4d86-a87c-f60dcafe33d4" />
-
-
-  
 <img width="1080" height="2400" alt="5888913974508588813" src="https://github.com/user-attachments/assets/9113597b-c6aa-41fb-94c6-a10c411590fb" />
-
 <img width="1080" height="2400" alt="5888913974508588812" src="https://github.com/user-attachments/assets/59e247e5-54b5-495f-b419-253918a41e68" />
-
 <img width="1080" height="2400" alt="5888913974508588811" src="https://github.com/user-attachments/assets/c50d1bbe-c088-401d-996d-3469dd5baa50" />
-
-
 </p>
 
 ## Interface Features
