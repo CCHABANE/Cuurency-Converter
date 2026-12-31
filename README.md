@@ -15,7 +15,7 @@ GreenEX provides a clean and intuitive interface designed to make currency conve
   <img src="https://github.com/user-attachments/assets/59e247e5-54b5-495f-b419-253918a41e68" width="23%" />
   <img src="https://github.com/user-attachments/assets/c50d1bbe-c088-401d-996d-3469dd5baa50" width="23%" />
 </p>
-## Interface Features
+**Interface Features**
 
 - **Minimal Design:** Clean layout with a modern green color palette.
 - **Currency Selection:** Easily select source and target currencies.
