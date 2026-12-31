@@ -31,3 +31,27 @@ GreenEX uses a green visual identity to create a fresh, clear, and consistent us
 ---
 
 **GreenX — Currency Conversion Made Simple.**
+
+
+# Currency Converter (Code Overview)
+
+An Android currency converter written in **Java** that fetches live exchange rates using **Retrofit** and **Gson**.
+
+## Tech Stack
+* **Language:** Java
+* **Networking:** Retrofit 2.11.0 + Gson Converter (`open.er-api.com`)
+* **Supported Currencies:** USD, EUR, DZD, GBP
+
+## Core Components (`MainActivity.java`)
+* **`ExchangeResponse`:** Data model mapping the API JSON response (`result`, `base_code`, and `rates` map).
+* **`CurrencyApiService`:** Retrofit interface defining the GET endpoint `v6/latest/{base}`.
+* **`getApiService()`:** Lazy-initialized Retrofit singleton pointing to `https://open.er-api.com/`.
+* **Currency & Flag Mapping:** Uses two `HashMap`s (`currencyCodes` and `currencyFlags`) to link display names to ISO codes and flag emojis, updating automatically on selection or swap.
+* **`convertWithRetrofit()`:** Validates user input, skips network calls when source and target currencies match, and executes asynchronous API requests via `enqueue()`. Formats the converted amount and unit rate on success, with error handling for invalid inputs and connection failures.
+
+
+## Setup Requirements
+1. Add dependencies to `build.gradle.kts (Module :app)`:
+   ```kotlin
+   implementation("com.squareup.retrofit2:retrofit:2.11.0")
+   implementation("com.squareup.retrofit2:converter-gson:2.11.0")
