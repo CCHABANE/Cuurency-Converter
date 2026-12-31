@@ -1,5 +1,6 @@
 # GreenEX
 <img src="https://github.com/user-attachments/assets/1646b116-0100-4d86-a87c-f60dcafe33d4" width="23%" />
+
 #GreenEXCHANGE
 A modern and simple currency converter application featuring a clean green interface and real-time exchange rates.
 
